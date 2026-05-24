@@ -286,7 +286,7 @@ The frontend mirrors the backend domains: API wrappers in `src/api`, quiz pages 
 
    ```bash
    cd frontend
-   npm ci
+   npm i
    npm run build
    ```
 
