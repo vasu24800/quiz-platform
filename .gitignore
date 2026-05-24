@@ -1,0 +1,25 @@
+.DS_Store
+.env
+
+# Editor/project-local files
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Django local artifacts
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# Node/Vite local artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/vite.config.d.ts
+frontend/vite.config.js
